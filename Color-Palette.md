@@ -45,8 +45,9 @@ If the color is light, the text will be dark; same for the opposite: if the colo
 #### Brightness level
 To calculate the brightness level of a color, the following formula is used:
 
-$( sqrt{ 0.241\*Red^2 + 0.691\*Green^2 + 0.068\*Blue^2 } )$
+$\sqrt{ 0.241\*Red^2 + 0.691\*Green^2 + 0.068\*Blue^2 }$
 
+If the result is less than the threshold of 130, it means the color is dark (i.e. the perceived brigthness is dark).
 
 #### Transformation from the base color
 Color|Transformation
